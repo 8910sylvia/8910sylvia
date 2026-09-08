@@ -27,27 +27,38 @@
 ### 🛠️ Tech Stack & Tools
 
 **Languages**
-Python
-SQL
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white" />
+</p>
 
 **ML / Data Science**
-
-Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn,
-Statistics, EDA
+<p>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
+</p>
 
 **BI & Analytics**
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/DAX-217346?style=flat-square" />
+</p>
 
-Microsoft Power BI, Power Query, DAX, MS Excel
+---
 
-
- 🚀 Featured Project
+### 🚀 Featured Project
 
 **[Titanic Survival Analysis](https://github.com/sylviabhattacharjee/titanic-survival-analysis)**
 Binary classification model (Logistic Regression & Decision Trees) predicting Titanic passenger survival — includes feature engineering, missing value handling, EDA on survival trends by gender/class, and model evaluation with accuracy, precision, recall, and F1-score.
 
 ---
 
- 💼 Experience
+### 💼 Experience
 
 **AI/ML Intern** @ Eduskills *(Jan 2026 – Mar 2026)*
 Implemented end-to-end ML workflows — preprocessing, training, and evaluation — using Python, Pandas, NumPy, and Scikit-learn.
@@ -57,7 +68,7 @@ Analyzed real-world datasets using Python, SQL, and Excel; built dashboards to s
 
 ---
 
- 📊 GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sylviabhattacharjee&show_icons=true&theme=radical" alt="Sylvia's GitHub stats" height="165"/>
@@ -77,8 +88,3 @@ Analyzed real-world datasets using Python, SQL, and Excel; built dashboards to s
 </p>
 
 <p align="center">⭐️ Thanks for stopping by — always open to collaborating on data & ML projects!</p>
-
-<!---
-8910sylvia/8910sylvia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
