@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sylvia Bhattacharjee</h1>
-<h3 align="center">Data Science Intern | Aspiring ML Engineer | Turning Data into Decisions</h3>
+<h3 align="center">Aspiring Data Analyst</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/sylvia-bhattacharjee" target="_blank">
