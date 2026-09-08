@@ -1,89 +1,74 @@
-<h1 align="center">Hi 👋, I'm Sylvia Bhattacharjee</h1>
-<h3 align="center">Aspiring Data Analyst</h3>
+<h1 align="center">Sylvia Bhattacharjee</h1>
+<h3 align="center">Data Science Intern</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/sylvia-bhattacharjee" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:sylviabhattacharjee2004@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" />
   </a>
+  <img src="https://img.shields.io/badge/Location-Kolkata,%20India-000000?style=flat-square" />
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+## Summary
 
-- 🎓 B.Tech in Computer Science & Engineering, JIS University, Kolkata (2023 – 2027)
-- 🔍 Currently exploring **Machine Learning**, **Data Analytics**, and **Business Intelligence**
-- 🧠 Building end-to-end ML workflows — from data preprocessing to model evaluation
-- 📊 Passionate about turning raw datasets into actionable business insights
-- 🌱 Currently sharpening skills in **Big Data**, **Power BI**, and **Feature Engineering**
-- 📍 Based in Kolkata, India
-- ⚡ Fun fact: I enjoy uncovering the story hidden inside messy data
+Data Science student pursuing a B.Tech in Computer Science & Engineering at JIS University (2023–2027). Experience building end-to-end machine learning workflows, from data preprocessing and feature engineering through model evaluation, and developing BI dashboards to support data-driven decisions. Comfortable with Python, SQL, and standard data science and BI tooling.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## Technical Skills
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white" />
-</p>
-
-**ML / Data Science**
-<p>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
-</p>
-
-**BI & Analytics**
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/DAX-217346?style=flat-square" />
-</p>
+| Category | Tools |
+|---|---|
+| Languages | Python, SQL, |
+| Machine Learning / Data Science | Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Statistics, EDA |
+| BI & Analytics | Microsoft Power BI, Power Query, DAX, Excel |
+| Concepts | Machine Learning, Data Preprocessing, Feature Engineering, Model Evaluation, Big Data |
 
 ---
 
-### 🚀 Featured Project
+## Experience
+
+**AI/ML Intern — Eduskills** *(Jan 2026 – Mar 2026)*
+Implemented end-to-end ML workflows covering data preprocessing, model training, and evaluation using Python, Pandas, NumPy, and Scikit-learn. Built and optimized regression and classification models on real-world datasets and presented insights to stakeholders.
+
+**Data Analytics Intern — The Developers Arena** *(Nov 2025 – Dec 2025)*
+Collected, cleaned, and analyzed real-world datasets using Python, SQL, and Excel. Designed dashboards and reports to communicate findings and support data-driven business decisions.
+
+---
+
+## Featured Project
 
 **[Titanic Survival Analysis](https://github.com/sylviabhattacharjee/titanic-survival-analysis)**
-Binary classification model (Logistic Regression & Decision Trees) predicting Titanic passenger survival — includes feature engineering, missing value handling, EDA on survival trends by gender/class, and model evaluation with accuracy, precision, recall, and F1-score.
+Binary classification model using Logistic Regression and Decision Trees to predict passenger survival. Included feature engineering, missing-value handling, categorical encoding, and exploratory analysis of survival trends by gender and class. Evaluated with accuracy, precision, recall, and F1-score.
 
 ---
 
-### 💼 Experience
+## Certifications
 
-**AI/ML Intern** @ Eduskills *(Jan 2026 – Mar 2026)*
-Implemented end-to-end ML workflows — preprocessing, training, and evaluation — using Python, Pandas, NumPy, and Scikit-learn.
-
-**Data Analytics Intern** @ The Developers Arena *(Nov 2025 – Dec 2025)*
-Analyzed real-world datasets using Python, SQL, and Excel; built dashboards to support data-driven decisions.
+- **Data Analytics and Big Data** — ARDENT, Kolkata (2026)
+- **Analyzing and Visualizing Data with Microsoft Power BI** — Skillcourse (2026)
+- **Programming in Java** — NPTEL (2025)
 
 ---
 
-### 🏆 GitHub Trophies
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sylviabhattacharjee&theme=tokyonight&no-frame=true&row=1&column=6" alt="Sylvia's GitHub trophies"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sylviabhattacharjee&theme=minimal" alt="Contribution activity" width="100%"/>
 </p>
 
-### 📈 Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sylviabhattacharjee&theme=tokyo-night" alt="Sylvia's contribution graph"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sylviabhattacharjee&layout=compact&theme=default&hide_border=true" alt="Top languages" height="160"/>
 </p>
 
-### 🧠 Top Languages
+---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sylviabhattacharjee&layout=compact&theme=tokyonight" alt="Top languages" height="165"/>
+  sylviabhattacharjee2004@gmail.com &nbsp;·&nbsp; Kolkata, India
 </p>
 
 ---
