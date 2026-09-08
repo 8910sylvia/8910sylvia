@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sylvia Bhattacharjee</h1>
-<h3 align="center">Aspiring Data Analyst | B.Tech CSE @JIS University</h3>
+<h3 align="center">Data Science Intern | Aspiring ML Engineer | Turning Data into Decisions</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/sylvia-bhattacharjee" target="_blank">
@@ -68,15 +68,22 @@ Analyzed real-world datasets using Python, SQL, and Excel; built dashboards to s
 
 ---
 
-### 📊 GitHub Stats
+### 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sylviabhattacharjee&show_icons=true&theme=radical" alt="Sylvia's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sylviabhattacharjee&theme=radical" alt="Sylvia's streak stats" height="165"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=sylviabhattacharjee&theme=tokyonight&no-frame=true&row=1&column=6" alt="Sylvia's GitHub trophies"/>
 </p>
 
+### 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sylviabhattacharjee&layout=compact&theme=radical" alt="Top languages" height="165"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sylviabhattacharjee&theme=tokyo-night" alt="Sylvia's contribution graph"/>
+</p>
+
+### 🧠 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sylviabhattacharjee&layout=compact&theme=tokyonight" alt="Top languages" height="165"/>
 </p>
 
 ---
